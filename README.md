@@ -104,7 +104,7 @@ Developed a machine learning model to predict whether a hotel booking is likely 
 ## 🤝 Connect With Me
 
 <p>
-  <a href="www.linkedin.com/in/chaitanyagirase">
+  <a href=""https://www.linkedin.com/in/chaitanyagirase/"">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/ChaitanyaGirase">
